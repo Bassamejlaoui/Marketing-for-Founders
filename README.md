@@ -44,6 +44,7 @@ Launch platforms, software directories, and communities are an easy way to get t
 
 **Launch platforms:**
 - [Betalist](https://betalist.com/)
+- [RankInPublic](https://rankinpublic.xyz/) (DR 55, free instant listing + keyless Agent API `/api/agent/submit` & Remote MCP `/api/mcp`)
 - [Fazier](https://fazier.com/)
 - [Uneed](https://www.uneed.best/)
 - [Microlaunch](https://microlaunch.net/)
